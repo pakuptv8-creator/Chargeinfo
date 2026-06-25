@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore paid services and boost your sales on CollectiHub. Compare pricing for highlighted ads, top-placement, and more.">
+
+    <!-- OpenGraph Tags -->
+    <meta property="og:title" content="Paid Services - CollectiHub">
+    <meta property="og:description" content="Boost your listings on CollectiHub with our premium placement and highlighting services.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://collectihub.example.com/seller-advantages.html">
+    <meta property="og:image" content="../media-files/logo.png">
+
+    <title>Платные услуги - CollectiHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="../media-files/logo.png" alt="CollectiHub Logo">
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                    <li class="nav-item">
+                        <a href="seller.html" class="nav-link">Продавцам</a>
+                        <ul class="dropdown">
+                            <li class="dropdown-item"><a href="seller.html#advantages" class="dropdown-link">Преимущества</a></li>
+                            <li class="dropdown-item"><a href="seller-advantages.html" class="dropdown-link">Платные услуги</a></li>
+                            <li class="dropdown-item"><a href="seller.html#faq" class="dropdown-link">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="buyer.html" class="nav-link">Покупателям</a>
+                        <ul class="dropdown">
+                            <li class="dropdown-item"><a href="buyer.html#advantages" class="dropdown-link">Преимущества</a></li>
+                            <li class="dropdown-item"><a href="buyer.html#faq" class="dropdown-link">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher"><a href="../ru/seller-advantages.html" class="lang-link active">RU</a> | <a href="../en/seller-advantages.html" class="lang-link">EN</a> | <a href="../kz/seller-advantages.html" class="lang-link">KZ</a></div>
+            <div class="header-actions">
+                <a href="seller.html" class="btn" data-type="publish">Опубликовать</a>
+                <a href="buyer.html" class="btn" data-type="view">Посмотреть</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="pricing-calculator">
+            <div class="container">
+                <h1>Платные услуги и калькулятор стоимости</h1>
+                <p class="intro-text">Выберите необходимые услуги и рассчитайте стоимость их использования для ваших объявлений.</p>
+
+                <div class="calculator-grid">
+                    <div class="calc-card" data-service="1">
+                        <h3>1. Выделение объявления цветом</h3>
+                        <p>Сделает ваше объявление более заметным в списке.</p>
+                        <div class="calc-control">
+                            <label>Срок действия (дней): <span class="days-val">1</span></label>
+                            <input type="range" min="1" max="30" value="1" class="days-slider">
+                        </div>
+                        <div class="calc-price">Стоимость: <span class="price-val">$0.19</span></div>
+                    </div>
+
+                    <div class="calc-card" data-service="2">
+                        <h3>2. Поднятие объявления в списке</h3>
+                        <p>Автоматическое поднятие в начало списка один раз в сутки.</p>
+                        <div class="calc-control">
+                            <label>Срок действия (дней): <span class="days-val">1</span></label>
+                            <input type="range" min="1" max="30" value="1" class="days-slider">
+                        </div>
+                        <div class="calc-price">Стоимость: <span class="price-val">$0.29</span></div>
+                    </div>
+
+                    <div class="calc-card" data-service="3">
+                        <h3>3. Закрепление в верхней части категории</h3>
+                        <p>Объявление отображается первым в списке своей категории.</p>
+                        <div class="calc-control">
+                            <label>Срок действия (дней): <span class="days-val">1</span></label>
+                            <input type="range" min="1" max="30" value="1" class="days-slider">
+                        </div>
+                        <div class="calc-price">Стоимость: <span class="price-val">$0.59</span></div>
+                    </div>
+
+                    <div class="calc-card" data-service="4">
+                        <h3>4. Размещение на главной странице</h3>
+                        <p>Объявление отображается в специальном блоке на главной.</p>
+                        <div class="calc-control">
+                            <label>Срок действия (дней): <span class="days-val">1</span></label>
+                            <input type="range" min="1" max="30" value="1" class="days-slider">
+                        </div>
+                        <div class="calc-price">Стоимость: <span class="price-val">$0.79</span></div>
+                    </div>
+
+                    <div class="calc-card" data-service="5">
+                        <h3>5. Пакет “Премиум”</h3>
+                        <p>Включает все вышеперечисленные функции. Максимальная эффективность.</p>
+                        <div class="calc-control">
+                            <label>Срок действия (дней): <span class="days-val">1</span></label>
+                            <input type="range" min="1" max="30" value="1" class="days-slider">
+                        </div>
+                        <div class="calc-price">Стоимость: <span class="price-val">$1.29</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seller-advantages">
+            <div class="container">
+                <h2>Преимущества платных услуг</h2>
+                <div class="advantages-grid">
+                    <div class="adv-item">
+                        <h4>Больше просмотров</h4>
+                        <p>Приоритетное размещение увеличивает видимость для покупателей.</p>
+                    </div>
+                    <div class="adv-item">
+                        <h4>Выделение среди конкурентов</h4>
+                        <p>Цветовая подсветка и закрепление привлекают внимание в насыщенных категориях.</p>
+                    </div>
+                    <div class="adv-item">
+                        <h4>Повышение доверия</h4>
+                        <p>Объявления на главной странице воспринимаются как более надежные.</p>
+                    </div>
+                    <div class="adv-item">
+                        <h4>Гибкость и контроль</h4>
+                        <p>Вы сами выбираете нужный срок и формат продвижения — от одного дня до месяца.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2>FAQ по платным услугам</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">Зачем нужен прайс-лист продавца?</div>
+                        <div class="faq-answer">Он помогает показать покупателям, что именно вы предлагаете и по каким ценам. Так люди быстрее понимают, подходит ли им ваш товар.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Как пользоваться калькулятором?</div>
+                        <div class="faq-answer">Просто передвиньте ползунок на нужное количество дней, и система автоматически рассчитает стоимость услуги.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CollectiHub</h4>
+                    <p>Лучшая площадка для коллекционеров.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="seller.html">Продавцам</a></li>
+                        <li><a href="buyer.html">Покупателям</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Документы</h4>
+                    <ul class="footer-links">
+                        <li><a href="policy.html">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CollectiHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
